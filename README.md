@@ -46,7 +46,10 @@
 
 ## Пересборка модели
 
+Требуется библиотека [build123d](https://github.com/gumyr/build123d):
+
 ```bash
+pip install -r requirements.txt
 python generate_tee.py
 ```
 
